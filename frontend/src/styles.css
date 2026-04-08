@@ -1,0 +1,5 @@
+.search-card {
+  top: 1rem;
+  z-index: 100;
+  backdrop-filter: blur(4px);
+}
